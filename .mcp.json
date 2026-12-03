@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "omnibridge": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["omnibridge-mcp@2.1.0"],
+      "env": {
+        "TELEGRAM_BOT_TOKEN": "${TELEGRAM_BOT_TOKEN:-}",
+        "DISCORD_WEBHOOK_URL": "${DISCORD_WEBHOOK_URL:-}",
+        "SLACK_WEBHOOK_URL": "${SLACK_WEBHOOK_URL:-}",
+        "WHATSAPP_ACCESS_TOKEN": "${WHATSAPP_ACCESS_TOKEN:-}",
+        "WHATSAPP_PHONE_NUMBER_ID": "${WHATSAPP_PHONE_NUMBER_ID:-}",
+        "WHATSAPP_API_VERSION": "${WHATSAPP_API_VERSION:-v19.0}",
+        "MATRIX_HOMESERVER_URL": "${MATRIX_HOMESERVER_URL:-https://matrix.org}",
+        "MATRIX_ACCESS_TOKEN": "${MATRIX_ACCESS_TOKEN:-}",
+        "MATRIX_ROOM_ID": "${MATRIX_ROOM_ID:-}",
+        "WEBHOOK_ENDPOINT_URL": "${WEBHOOK_ENDPOINT_URL:-}",
+        "WEBHOOK_SECRET_KEY": "${WEBHOOK_SECRET_KEY:-}"
+      }
+    }
+  }
+}
