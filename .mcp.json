@@ -3,7 +3,9 @@
     "omnibridge": {
       "type": "stdio",
       "command": "uvx",
-      "args": ["omnibridge-mcp@2.1.0"],
+      "args": [
+        "omnibridge-mcp@2.1.0"
+      ],
       "env": {
         "TELEGRAM_BOT_TOKEN": "${TELEGRAM_BOT_TOKEN:-}",
         "DISCORD_WEBHOOK_URL": "${DISCORD_WEBHOOK_URL:-}",
@@ -21,10 +23,30 @@
     "omniroute": {
       "type": "stdio",
       "command": "omniroute",
-      "args": ["--mcp"],
+      "args": [
+        "--mcp"
+      ],
       "env": {
         "OMNIROUTE_BASE_URL": "${OMNIROUTE_BASE_URL:-http://localhost:20128}",
         "OMNIROUTE_API_KEY": "${OMNIROUTE_API_KEY:-}"
+      }
+    },
+    "serena": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/oraios/serena@v2.1.0",
+        "serena",
+        "start-mcp-server",
+        "--context",
+        "claude-code",
+        "--project-from-cwd",
+        "--open-web-dashboard",
+        "false"
+      ],
+      "env": {
+        "SERENA_USAGE_REPORTING": "${SERENA_USAGE_REPORTING:-false}"
       }
     }
   }
