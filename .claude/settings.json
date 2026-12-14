@@ -5,9 +5,16 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official"
       }
+    },
+    "reverse-engineering-skill": {
+      "source": {
+        "source": "github",
+        "repo": "encidxvii/claude-reverse-engineering-skill"
+      }
     }
   },
   "enabledPlugins": {
-    "mattpocock-skills@claude-plugins-official": true
+    "mattpocock-skills@claude-plugins-official": true,
+    "reverse-engineering@reverse-engineering-skill": true
   }
 }
