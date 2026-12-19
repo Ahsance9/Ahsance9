@@ -1,0 +1,4 @@
+# Serena creates this per session; it detects languages only when it first
+# creates project.yml, so committing it before the repo has code would lock
+# in an empty language list.
+.serena/
